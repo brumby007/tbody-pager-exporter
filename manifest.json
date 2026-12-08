@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "TBody Auto Pager Exporter",
+  "version": "1.1.1",
+  "description": "自动翻页采集表格数据并合并导出 HTML (Auto-paginate, collect table data across pages, and export a merged HTML file)",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "TBody Exporter",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

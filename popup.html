@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TBody 导出</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main>
+    <h1>TBody 自动翻页导出</h1>
+
+    <label for="iframeSelect">目标 iframe</label>
+    <div class="row">
+      <select id="iframeSelect"></select>
+      <button id="refreshFramesBtn" type="button">扫描 iframe</button>
+    </div>
+
+    <label for="theadXpath">thead XPath</label>
+    <div class="row">
+      <input id="theadXpath" type="text" placeholder="例如：//table/thead" />
+      <button id="highlightTheadBtn" type="button">点亮</button>
+    </div>
+
+    <label for="tbodyXpath">tbody XPath</label>
+    <div class="row">
+      <input id="tbodyXpath" type="text" placeholder="例如：//table/tbody" />
+      <button id="highlightTbodyBtn" type="button">点亮</button>
+    </div>
+
+    <label for="nextXpath">下一页按钮 XPath</label>
+    <div class="row">
+      <input id="nextXpath" type="text" placeholder="例如：//a[@class='next']" />
+      <button id="highlightNextBtn" type="button">点亮</button>
+    </div>
+
+    <div class="row compact">
+      <label for="maxWaitMs">翻页最长等待(ms)</label>
+      <input id="maxWaitMs" type="number" min="1000" step="500" value="30000" />
+      <label for="maxPages">最大页数</label>
+      <input id="maxPages" type="number" min="1" step="1" value="200" />
+    </div>
+
+    <div class="action-row">
+      <button id="startBtn" type="button" class="primary">开始采集并导出</button>
+      <button id="stopBtn" type="button" class="danger" disabled>停止采集</button>
+      <button id="closeBtn" type="button" class="close-btn">关闭</button>
+    </div>
+
+    <pre id="log"></pre>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

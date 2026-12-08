@@ -1,0 +1,10 @@
+# 测试页面与测试数据
+test-page.html
+test-e2e.js
+test-smart-wait.html
+
+# 测试浏览器配置
+.test-profile/
+
+# workbuddy 对话/记忆文件
+.workbuddy/

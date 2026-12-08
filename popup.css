@@ -1,0 +1,120 @@
+:root {
+  --bg: #0f172a;
+  --panel: #111827;
+  --line: #374151;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --primary: #22c55e;
+  --danger: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Microsoft YaHei", "Segoe UI", sans-serif;
+  background: linear-gradient(160deg, #0b1020, #0f172a 45%, #13213f);
+  color: var(--text);
+  width: 100%;
+}
+
+main {
+  padding: 12px;
+}
+
+h1 {
+  font-size: 16px;
+  margin: 0 0 10px;
+}
+
+label {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 8px 0 4px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.row.compact {
+  margin-top: 8px;
+  gap: 6px;
+  justify-content: flex-start;
+}
+
+select,
+input,
+button {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 7px 9px;
+  font-size: 12px;
+}
+
+input,
+select {
+  flex: 1;
+  min-width: 0;
+}
+
+.row.compact input {
+  width: 92px;
+  flex: none;
+}
+
+button {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:hover {
+  filter: brightness(1.08);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.action-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.primary {
+  flex: 1;
+  background: #14532d;
+  border-color: #1f7a42;
+}
+
+.danger {
+  background: #7f1d1d;
+  border-color: #b91c1c;
+}
+
+.close-btn {
+  background: #1e293b;
+  border-color: #475569;
+}
+
+#log {
+  margin: 10px 0 0;
+  border: 1px solid var(--line);
+  background: #0b1220;
+  border-radius: 8px;
+  padding: 8px;
+  height: 180px;
+  overflow: auto;
+  white-space: pre-wrap;
+  font-size: 12px;
+  line-height: 1.45;
+}
