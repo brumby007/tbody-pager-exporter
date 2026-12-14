@@ -13,6 +13,9 @@
 [![GitHub last commit](https://img.shields.io/github/last-commit/brumby007/tbody-pager-exporter?style=flat-square)](https://github.com/brumby007/tbody-pager-exporter/commits/main)
 [![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://www.google.com/chrome/)
 
+
+![TBody Auto Pager Exporter 分页表格合并导出演示](assets/demo.svg)
+
 </div>
 
 ## 它解决什么问题？
