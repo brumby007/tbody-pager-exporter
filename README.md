@@ -12,6 +12,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/brumby007/tbody-pager-exporter?style=flat-square)](https://github.com/brumby007/tbody-pager-exporter/stargazers)
 [![GitHub last commit](https://img.shields.io/github/last-commit/brumby007/tbody-pager-exporter?style=flat-square)](https://github.com/brumby007/tbody-pager-exporter/commits/main)
 [![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://www.google.com/chrome/)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](LICENSE)
 
 
 ![TBody Auto Pager Exporter 分页表格合并导出演示](assets/demo.svg)
@@ -85,6 +86,10 @@ TBody Auto Pager Exporter 让你在浏览器里直接完成：
 ## English summary
 
 TBody Auto Pager Exporter is a Chrome extension that collects HTML table rows across paginated pages and exports them as one merged HTML file that Excel can open. It supports tables inside iframes, XPath-based targeting, smart waiting for page updates, automatic retry, and text-preserving export to avoid scientific-notation conversion.
+
+## 许可证
+
+本项目采用 [GNU General Public License v3.0](LICENSE) 授权。
 
 ## 反馈与支持
 
